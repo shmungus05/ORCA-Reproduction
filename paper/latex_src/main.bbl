@@ -1,0 +1,308 @@
+\begin{thebibliography}{10}
+
+\bibitem{Vovk:2005}
+Vladimir Vovk, Alexander Gammerman, and Glenn Shafer.
+\newblock {\em Algorithmic learning in a random world}, volume~29.
+\newblock Springer, 2005.
+
+\bibitem{Seoni:2023}
+Silvia Seoni, Vicnesh Jahmunah, Massimo Salvi, Prabal~Datta Barua, Filippo
+  Molinari, and U.~Rajendra Acharya.
+\newblock Application of uncertainty quantification to artificial intelligence
+  in healthcare: A review of last decade (2013–2023).
+\newblock {\em Computers in Biology and Medicine}, 165:107441, 2023.
+
+\bibitem{Fujimoto:2022}
+Yugo Fujimoto, Kei Nakagawa, Kentaro Imajo, and Kentaro Minami.
+\newblock Uncertainty aware trader-company method: Interpretable stock price
+  prediction capturing uncertainty.
+\newblock In {\em 2022 IEEE International Conference on Big Data (Big Data)},
+  pages 1238--1245, 2022.
+
+\bibitem{Blasco:2024}
+Txus Blasco, J.~Salvador Sánchez, and Vicente García.
+\newblock A survey on uncertainty quantification in deep learning for financial
+  time series prediction.
+\newblock {\em Neurocomputing}, 576:127339, 2024.
+
+\bibitem{Michelmore:2020}
+Rhiannon Michelmore, Matthew Wicker, Luca Laurenti, Luca Cardelli, Yarin Gal,
+  and Marta Kwiatkowska.
+\newblock Uncertainty quantification with statistical guarantees in end-to-end
+  autonomous driving control.
+\newblock In {\em 2020 IEEE International Conference on Robotics and Automation
+  (ICRA)}, pages 7344--7350, 2020.
+
+\bibitem{Su:2023}
+Sanbao Su, Yiming Li, Sihong He, Songyang Han, Chen Feng, Caiwen Ding, and Fei
+  Miao.
+\newblock Uncertainty quantification of collaborative detection for
+  self-driving.
+\newblock In {\em 2023 IEEE International Conference on Robotics and Automation
+  (ICRA)}, pages 5588--5594. IEEE, 2023.
+
+\bibitem{Grewal:2024}
+Ruben Grewal, Paolo Tonella, and Andrea Stocco.
+\newblock Predicting safety misbehaviours in autonomous driving systems using
+  uncertainty quantification.
+\newblock {\em arXiv preprint arXiv:2404.18573}, 2024.
+
+\bibitem{Papadopoulos:2002}
+Harris Papadopoulos, Kostas Proedrou, Volodya Vovk, and Alex Gammerman.
+\newblock Inductive confidence machines for regression.
+\newblock In Tapio Elomaa, Heikki Mannila, and Hannu Toivonen, editors, {\em
+  Machine Learning: ECML 2002}, pages 345--356, Berlin, Heidelberg, 2002.
+  Springer Berlin Heidelberg.
+
+\bibitem{Neeven:2018}
+Jelmer Neeven and Evgueni Smirnov.
+\newblock Conformal stacked weather forecasting.
+\newblock In Alex Gammerman, Vladimir Vovk, Zhiyuan Luo, Evgueni Smirnov, and
+  Ralf Peeters, editors, {\em Proceedings of the Seventh Workshop on Conformal
+  and Probabilistic Prediction and Applications}, volume~91 of {\em Proceedings
+  of Machine Learning Research}, pages 220--233. PMLR, 11--13 Jun 2018.
+
+\bibitem{Messoudi:2022}
+Soundouss Messoudi, S{\'e}bastien Destercke, and Sylvain Rousseau.
+\newblock Ellipsoidal conformal inference for multi-target regression.
+\newblock In {\em Conformal and Probabilistic Prediction with Applications},
+  pages 294--306. PMLR, 2022.
+
+\bibitem{Xu:2024}
+Chen Xu, Hanyang Jiang, and Yao Xie.
+\newblock Conformal prediction for multi-dimensional time series by ellipsoidal
+  sets.
+\newblock In {\em Forty-first International Conference on Machine Learning},
+  2024.
+
+\bibitem{wang:2023}
+Zhendong Wang, Ruijiang Gao, Mingzhang Yin, Mingyuan Zhou, and David Blei.
+\newblock Probabilistic conformal prediction using conditional random samples.
+\newblock In {\em Proceedings of The 26th International Conference on
+  Artificial Intelligence and Statistics}, volume 206 of {\em Proceedings of
+  Machine Learning Research}, pages 8814--8836. PMLR, 25--27 Apr 2023.
+
+\bibitem{Shafer:2008}
+Glenn Shafer and Vladimir Vovk.
+\newblock A tutorial on conformal prediction.
+\newblock {\em Journal of Machine Learning Research}, 9(3), 2008.
+
+\bibitem{Lei:2018}
+Jing Lei, Max G’Sell, Alessandro Rinaldo, Ryan~J Tibshirani, and Larry
+  Wasserman.
+\newblock Distribution-free predictive inference for regression.
+\newblock {\em Journal of the American Statistical Association},
+  113(523):1094--1111, 2018.
+
+\bibitem{Romano:2019}
+Yaniv Romano, Evan Patterson, and Emmanuel Candes.
+\newblock Conformalized quantile regression.
+\newblock In H.~Wallach, H.~Larochelle, A.~Beygelzimer, F.~d\textquotesingle
+  Alch\'{e}-Buc, E.~Fox, and R.~Garnett, editors, {\em Advances in Neural
+  Information Processing Systems}, volume~32. Curran Associates, Inc., 2019.
+
+\bibitem{Kivaranovic:2020}
+Danijel Kivaranovic, Kory~D Johnson, and Hannes Leeb.
+\newblock Adaptive, distribution-free prediction intervals for deep networks.
+\newblock In {\em International Conference on Artificial Intelligence and
+  Statistics}, pages 4346--4356. PMLR, 2020.
+
+\bibitem{Alaa:2023}
+Ahmed~M. Alaa, Zeshan Hussain, and David Sontag.
+\newblock Conformalized unconditional quantile regression.
+\newblock In Francisco Ruiz, Jennifer Dy, and Jan-Willem van~de Meent, editors,
+  {\em Proceedings of The 26th International Conference on Artificial
+  Intelligence and Statistics}, volume 206 of {\em Proceedings of Machine
+  Learning Research}, pages 10690--10702. PMLR, 25--27 Apr 2023.
+
+\bibitem{Sesia:2021}
+Matteo Sesia and Yaniv Romano.
+\newblock Conformal prediction using conditional histograms.
+\newblock {\em Advances in Neural Information Processing Systems},
+  34:6304--6315, 2021.
+
+\bibitem{Lei:2013}
+Jing Lei, James Robins, and Larry Wasserman.
+\newblock Distribution-free prediction sets.
+\newblock {\em Journal of the American Statistical Association},
+  108(501):278--287, 2013.
+
+\bibitem{Lei:2014}
+Jing Lei and Larry Wasserman.
+\newblock Distribution-free prediction bands for non-parametric regression.
+\newblock {\em Journal of the Royal Statistical Society Series B: Statistical
+  Methodology}, 76(1):71--96, 2014.
+
+\bibitem{Izbicki:2020}
+Rafael Izbicki, Gilson Shimizu, and Rafael Stern.
+\newblock Flexible distribution-free conditional predictive bands using density
+  estimators.
+\newblock In Silvia Chiappa and Roberto Calandra, editors, {\em Proceedings of
+  the Twenty Third International Conference on Artificial Intelligence and
+  Statistics}, volume 108 of {\em Proceedings of Machine Learning Research},
+  pages 3068--3077. PMLR, 26--28 Aug 2020.
+
+\bibitem{Chernozhukov:2021}
+Victor Chernozhukov, Kaspar W{\"u}thrich, and Yinchu Zhu.
+\newblock Distributional conformal prediction.
+\newblock {\em Proceedings of the National Academy of Sciences},
+  118(48):e2107794118, 2021.
+
+\bibitem{Izbicki:2022}
+Rafael Izbicki, Gilson Shimizu, and Rafael~B. Stern.
+\newblock Cd-split and hpd-split: Efficient conformal regions in high
+  dimensions.
+\newblock {\em Journal of Machine Learning Research}, 23(87):1--32, 2022.
+
+\bibitem{Tumu:2024}
+Renukanandan Tumu, Matthew Cleaveland, Rahul Mangharam, George Pappas, and Lars
+  Lindemann.
+\newblock Multi-modal conformal prediction regions by optimizing convex shape
+  templates.
+\newblock In {\em Proceedings of the 6th Annual Learning for Dynamics \&
+  Control Conference}, volume 242 of {\em Proceedings of Machine Learning
+  Research}, pages 1343--1356. PMLR, 15--17 Jul 2024.
+
+\bibitem{Guha:2024}
+Etash~Kumar Guha, Shlok Natarajan, Thomas M{\"o}llenhoff, Mohammad~Emtiyaz
+  Khan, and Eugene Ndiaye.
+\newblock Conformal prediction via regression-as-classification.
+\newblock In {\em The Twelfth International Conference on Learning
+  Representations}, 2024.
+
+\bibitem{Papadopoulos:2011}
+Harris Papadopoulos, Vladimir Vovk, and Alex Gammerman.
+\newblock Regression conformal prediction with nearest neighbours.
+\newblock {\em Journal of Artificial Intelligence Research}, 40:815--840, 2011.
+
+\bibitem{Bellotti:2020}
+Anthony Bellotti.
+\newblock Constructing normalized nonconformity measures based on maximizing
+  predictive efficiency.
+\newblock In Alexander Gammerman, Vladimir Vovk, Zhiyuan Luo, Evgueni Smirnov,
+  and Giovanni Cherubin, editors, {\em Proceedings of the Ninth Symposium on
+  Conformal and Probabilistic Prediction and Applications}, volume 128 of {\em
+  Proceedings of Machine Learning Research}, pages 41--54. PMLR, 09--11 Sep
+  2020.
+
+\bibitem{Amoukou:2023}
+Salim~I Amoukou and Nicolas~JB Brunel.
+\newblock Adaptive conformal prediction by reweighting nonconformity score.
+\newblock {\em arXiv preprint arXiv:2303.12695}, 2023.
+
+\bibitem{stutz2021learning}
+David Stutz, Ali~Taylan Cemgil, Arnaud Doucet, et~al.
+\newblock Learning optimal conformal classifiers.
+\newblock {\em arXiv preprint arXiv:2110.09192}, 2021.
+
+\bibitem{Einbinder:2022}
+Bat-Sheva Einbinder, Yaniv Romano, Matteo Sesia, and Yanfei Zhou.
+\newblock Training uncertainty-aware classifiers with conformalized deep
+  learning.
+\newblock In Alice~H. Oh, Alekh Agarwal, Danielle Belgrave, and Kyunghyun Cho,
+  editors, {\em Advances in Neural Information Processing Systems}, 2022.
+
+\bibitem{bai2022efficient}
+Yu~Bai, Song Mei, Huan Wang, Yingbo Zhou, and Caiming Xiong.
+\newblock Efficient and differentiable conformal prediction with general
+  function classes.
+\newblock {\em arXiv preprint arXiv:2202.11091}, 2022.
+
+\bibitem{Messoudi:2021}
+Soundouss Messoudi, Sébastien Destercke, and Sylvain Rousseau.
+\newblock Copula-based conformal prediction for multi-target regression.
+\newblock {\em Pattern Recognition}, 120:108101, 2021.
+
+\bibitem{sun:2022}
+Sophia~Huiwen Sun and Rose Yu.
+\newblock Copula conformal prediction for multi-step time series prediction.
+\newblock In {\em The Twelfth International Conference on Learning
+  Representations}, 2024.
+
+\bibitem{angelopoulos2023conformal}
+Anastasios~N Angelopoulos, Stephen Bates, et~al.
+\newblock Conformal prediction: A gentle introduction.
+\newblock {\em Foundations and Trends{\textregistered} in Machine Learning},
+  16(4):494--591, 2023.
+
+\bibitem{Tibshirani:2019}
+Ryan~J Tibshirani, Rina Foygel~Barber, Emmanuel Candes, and Aaditya Ramdas.
+\newblock Conformal prediction under covariate shift.
+\newblock {\em Advances in neural information processing systems}, 32, 2019.
+
+\bibitem{Meinshausen:2006}
+Nicolai Meinshausen.
+\newblock Quantile regression forests.
+\newblock {\em Journal of Machine Learning Research}, 7(35):983--999, 2006.
+
+\bibitem{bishop1994mixture}
+Christopher~M Bishop.
+\newblock Mixture density networks.
+\newblock Technical report, Aston University, 1994.
+
+\bibitem{rothfuss2019conditional}
+Jonas Rothfuss, Fabio Ferreira, Simon Walther, and Maxim Ulrich.
+\newblock Conditional density estimation with neural networks: Best practices
+  and benchmarks.
+\newblock {\em arXiv:1903.00954}, 2019.
+
+\bibitem{deng2012mnist}
+Li~Deng.
+\newblock The mnist database of handwritten digit images for machine learning
+  research.
+\newblock {\em IEEE Signal Processing Magazine}, 29(6):141--142, 2012.
+
+\bibitem{blogfeedback_304}
+Krisztian Buza.
+\newblock {BlogFeedback}.
+\newblock UCI Machine Learning Repository, 2014.
+\newblock {DOI}: https://doi.org/10.24432/C58S3F.
+
+\bibitem{facebook_comment_volume_363}
+Kamaljot Singh.
+\newblock {Facebook Comment Volume}.
+\newblock UCI Machine Learning Repository, 2015.
+\newblock {DOI}: https://doi.org/10.24432/C5Q886.
+
+\bibitem{Cho:2020}
+Dongjin Cho, Cheolhee Yoo, Jungho Im, and Dong-Hyun Cha.
+\newblock Comparative assessment of various machine learning-based bias
+  correction methods for numerical weather prediction model forecasts of
+  extreme air temperatures in urban areas.
+\newblock {\em Earth and Space Science}, 7(4):e2019EA000740, 2020.
+
+\bibitem{Loftsgaarden:1965}
+Don~O Loftsgaarden and Charles~P Quesenberry.
+\newblock A nonparametric estimate of a multivariate density function.
+\newblock {\em The Annals of Mathematical Statistics}, 36(3):1049--1051, 1965.
+
+\bibitem{Zhao:2022}
+Puning Zhao and Lifeng Lai.
+\newblock Analysis of knn density estimation.
+\newblock {\em IEEE Transactions on Information Theory}, 68(12):7971--7995,
+  2022.
+
+\bibitem{Buza:2014}
+Krisztian Buza.
+\newblock {BlogFeedback}.
+\newblock UCI Machine Learning Repository, 2014.
+\newblock {DOI}: https://doi.org/10.24432/C58S3F.
+
+\bibitem{Singh:2015}
+Kamaljot Singh.
+\newblock {Facebook Comment Volume}.
+\newblock UCI Machine Learning Repository, 2015.
+\newblock {DOI}: https://doi.org/10.24432/C5Q886.
+
+\bibitem{Rana:2013}
+Prashant Rana.
+\newblock {Physicochemical Properties of Protein Tertiary Structure}.
+\newblock UCI Machine Learning Repository, 2013.
+\newblock {DOI}: https://doi.org/10.24432/C5QW3H.
+
+\bibitem{temperature:2020}
+{Bias correction of numerical prediction model temperature forecast}.
+\newblock UCI Machine Learning Repository, 2020.
+\newblock {DOI}: https://doi.org/10.24432/C59K76.
+
+\end{thebibliography}

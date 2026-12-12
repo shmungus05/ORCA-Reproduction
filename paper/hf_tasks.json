@@ -1,0 +1,71 @@
+[
+  {
+    "id": "2604.21595",
+    "arxiv": "https://arxiv.org/abs/2604.21595v2",
+    "title": "A Kernel Nonconformity Score for Multivariate Conformal Prediction",
+    "authors": "Louis Meyer, Wenkai Xu",
+    "area": "General",
+    "tags": ["Conformal Prediction", "Uncertainty Quantification"],
+    "claim": "The kernel score produces smaller prediction regions than the Mahalanobis baseline while maintaining nominal coverage, for both linear and MLP models.",
+    "source": "Table 1",
+    "section": "Section 5.1",
+    "caption": "Results on synthetic data across 30 seeds. All values reported as mean ± std. Bold indicates best volume per model and α.",
+    "image": "img/2604.21595.png",
+    "image_w": 1370,
+    "image_h": 768,
+    "task": "Generate the paper's synthetic data, run both methods and compare prediction-region volume and coverage. Start at 90% nominal coverage; clearly distinguish this subset from the full table.",
+    "details": [
+      ["The paper reports", "At 90% nominal coverage, Kernel vs. Mahalanobis volume is 2.49646 vs. 2.82873 for the linear model and 0.47828 vs. 0.52723 for the MLP."],
+      ["Author code", "https://github.com/meyerlouis/mks-conformal (pinned at commit 490777fd3647558c6bf9e23dabc765624ab707ec)"],
+      ["Data", "Synthetic, generated locally. No external dataset or checkpoint is needed."],
+      ["Compute", "A small run needs one CPU thread and no GPU."],
+      ["Full reproduction", "30 seeds, both models and all four reported coverage levels, keeping the paper's data splits and metric definitions."]
+    ]
+  },
+  {
+    "id": "2610.23917",
+    "arxiv": "https://arxiv.org/abs/2610.23917v2",
+    "title": "Announced Breaks Separate Conformal Reliability from Frequency Calibration",
+    "authors": "Karl Li",
+    "area": "Other",
+    "tags": ["Time Series Forecasting", "Conformal Prediction"],
+    "claim": "Over the first 50 forecasts after a break, formA reduces ACI's frequency gap by 60.3–74.9% across the paper's tested break configurations.",
+    "source": "Table 2",
+    "section": "Appendix C; Section 5",
+    "caption": "Frequency gap of form A and of its two parts, each less ACI's at step 1.0, over the first m forecasts at every declared count. Form A moves its state to the quantile of the evaluated scores at the boundary and boosts its step. The boost alone keeps ACI's state at the boundary, and the move alone keeps ACI's step. A negative difference is closer to nominal than ACI. The move alone's cells over the first 5,000 forecasts print at five decimals to show their sign.",
+    "image": "img/2610.23917.png",
+    "image_w": 1377,
+    "image_h": 986,
+    "task": "Generate paired time-series streams, run ACI and formA, and compare their first-50 frequency gaps. Report the difference and uncertainty across repeated streams.",
+    "details": [
+      ["The paper reports", "In the mean-shift setting, the frequency gap falls from 0.0322 to 0.0081. Smaller is better."],
+      ["Author artifact", "https://zenodo.org/records/23655574"],
+      ["Data", "Generated 5,510-point streams. The full experiment covers four nonzero-break settings."],
+      ["Compute", "A small run needs one CPU thread and no GPU."],
+      ["Full reproduction", "1,000 replications per setting, paired streams, the published update schedule and paired-bootstrap comparisons."]
+    ]
+  },
+  {
+    "id": "2606.15247",
+    "arxiv": "https://arxiv.org/abs/2606.15247v1",
+    "title": "Exploring Starts Are Not Enough: Counterexamples and a Fix for Monte Carlo Exploring Starts",
+    "authors": "Octave Oliviers, Glenn Vinnicombe",
+    "area": "General",
+    "tags": ["Reinforcement Learning", "Classic Reinforcement Learning"],
+    "claim": "Under a prescribed sampling strategy and initial conditions, initial-visit Monte Carlo exploring starts cycles among six suboptimal policies.",
+    "source": "Figure 1",
+    "section": "Section 2",
+    "caption": "The sampling strategy described on page 3 forces IV MC-O-PI to cycle indefinitely between six suboptimal policies for every initial condition in Q₀. This figure depicts the expected cycle in the policies {πₖ} (middle) and in the estimates {qₖ} (bottom). The \"move\" action corresponds to a∗, and \"stay\" to ā. The dotted lines are the boundaries between regions, namely where q(s, a∗) = q(s, ā).",
+    "image": "img/2606.15247.png",
+    "image_w": 1294,
+    "image_h": 1874,
+    "task": "Implement the three-state example, record every policy transition and independently check the visited policies' values against the optimal policy.",
+    "details": [
+      ["The paper reports", "Cycling among six suboptimal policies, with discount factor 0.9, under the stated conditions."],
+      ["Code", "There is no official author code, so implement the example from the paper."],
+      ["Data", "The paper's finite synthetic decision process. No download is needed."],
+      ["Compute", "One CPU thread and no GPU."],
+      ["Scope", "A finite simulation can test observed cycling and suboptimality; it cannot prove indefinite cycling. Declare the initialization and pseudocounts you use."]
+    ]
+  }
+]

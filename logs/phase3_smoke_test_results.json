@@ -1,0 +1,43 @@
+{
+  "status": "PASSED",
+  "checks": {
+    "ortools_glop": "OK",
+    "ortools_cpsat": "OK",
+    "qnet_smoke": {
+      "train_sec": 5.728,
+      "results": {
+        "PCP": {
+          "coverage": 0.86,
+          "size_mean": 2.4405
+        },
+        "ORCA-MILP": {
+          "coverage": 0.88,
+          "size_mean": 1.426,
+          "scale_q": 1.1259,
+          "runtime_sec": 2.049,
+          "status": "OPTIMAL"
+        },
+        "ORCA-LP": {
+          "coverage": 0.89,
+          "size_mean": 1.3643,
+          "scale_q": 1.0671,
+          "runtime_sec": 0.095,
+          "status": "ok"
+        },
+        "ORCA-GREEDY": {
+          "coverage": 0.89,
+          "size_mean": 1.7965,
+          "scale_q": 1.5929,
+          "runtime_sec": 0.187,
+          "status": "ok"
+        }
+      }
+    },
+    "qrf_smoke": {
+      "train_sec": 2.405,
+      "coverage": 0.96,
+      "size_mean": 1.5044
+    }
+  },
+  "total_sec": 10.841
+}

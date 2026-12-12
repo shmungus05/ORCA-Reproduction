@@ -1,0 +1,19 @@
+{
+ "2505.21938": "reviewed claim cites 'Section 5, printed page 9; Figure 1a/b, printed page 10' but the cropped image is 'Figure 1b (and 1a), page 10; numbers stated in Section 5, page 9'",
+ "2505.23458": "reviewed claim cites 'Latest v2: Table 2, printed page 9 (imported Table 3 locator is stale); hyperparameters Table 4' but the cropped image is 'Table 3, page 9'",
+ "2510.16937": "reviewed claim cites 'Figure 3, printed page10; Table1 and Section4.3 in 2510.16937v2' but the cropped image is 'Figure 4, page 17'",
+ "2510.17385": "reviewed claim cites 'Current v6 Figure 7,page10, attribution ablation; imported Figure4 anchor has moved.' but the cropped image is 'Figure 4, page 9 (exact gaps stated in Section 3.3, page 8)'",
+ "2511.11934": "reviewed claim cites 'Table17, AppendixF (current 2511.11934v4); upstream Table15 locator is stale' but the cropped image is 'Table 15, page 34 (Appendix F); summarized in Section 4.3, page 8'",
+ "2602.02799": "reviewed claim cites 'Figure 5, printed/PDF page 7; imported Figure 3 is a different domain' but the cropped image is 'Figure 3, page 6'",
+ "2603.05066": "reviewed claim cites 'v4 Figure 1, PDF/printed page 1; Figure 3, PDF page 5; Appendix F for protocol' but the cropped image is 'Figure 1 (Single-Task panel), page 2; per-benchmark curves in Figure 3 (top row), page 5, and Figures 13-15 in the appendix'",
+ "2603.14145": "reviewed claim cites 'Main Table 3, PDF page 7; Appendix H.1 Table 11 for modality ablation' but the cropped image is 'Table 3, page 7'",
+ "2603.22570": "reviewed claim cites 'Table 10, printed/PDF page 28, in 2603.22570v3 (upstream Table 9/page 25 locator is stale)' but the cropped image is 'Table 9 (Appendix D.5), page 25; summarized in Figure 5A/C and the abstract'",
+ "2604.11791": "reviewed claim cites 'Current Figure 3, PDF/printed page 5; Section 3.1' but the cropped image is 'Figure 4, page 5'",
+ "2604.21909": "reviewed claim cites 'Table 6, printed/PDF page 28; source-summary Table 1 locator is stale' but the cropped image is 'Table 1, page 16 (same numbers in Section 4.1 and Figure 2, page 5)'",
+ "2605.11936": "reviewed claim cites 'Current Table10(single-seed position ablation); Table2(five-seed means), 2605.11936v3' but the cropped image is 'Table 2, page 6 (full per-position breakdown in Table 6, Appendix A, page 14)'",
+ "2606.07239": "reviewed claim cites 'Table 14, Appendix B.8, page 23 (current version); imported Table 8/page 19 is stale' but the cropped image is 'Table 8, page 19 (appendix B.4); the corresponding joint plots are Figure 4, page 8'",
+ "2606.15332": "reviewed claim cites 'Table 8, page 22 in v2; summary Table 1, page 8' but the cropped image is 'Table 7, page 19 (summary version in Table 1, page 8)'",
+ "2607.05019": "reviewed claim cites 'Table 2, page 7 in v3; actor-disjoint CREMA-D comparison' but the cropped image is 'Table 1, page 6'",
+ "2607.05171": "reviewed claim cites 'Table 15, page 27 in v2; Figure 4a few-shot curve' but the cropped image is 'Table 3, page 23 (Appendix E.5); curves in Figure 4a, page 10'",
+ "2609.25963": "reviewed claim cites 'Table 9, Appendix D.2 (pinned version; imported Table 6 anchor drifted)' but the cropped image is 'Table 6, page 19 (Appendix C.2)'"
+}
